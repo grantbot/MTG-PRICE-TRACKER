@@ -1,0 +1,31 @@
+4 Gran-Gran
+4 Abandon Attachments
+4 Accumulate Wisdom
+4 Combustion Technique
+4 Firebending Lesson
+1 Flashback
+1 Improvisation Capstone
+2 Iroh's Demonstration
+2 It'll Quench Ya!
+4 Jeskai Revelation
+3 Stock Up
+4 Tablet of Discovery
+4 Great Hall of the Biblioplex
+3 Hallowed Fountain
+3 Island
+4 Riverpyre Verge
+3 Spirebluff Canal
+4 Steam Vents
+2 Sundown Pass
+
+Sideboard
+1 Annul
+1 Disdainful Stroke
+1 Emeritus of Ideation
+2 Flashfreeze
+1 Ghost Vacuum
+4 Price of Freedom
+1 Ral, Crackling Wit
+1 Return the Favor
+1 Slagstorm
+2 Spell Pierce
